@@ -8,6 +8,8 @@ I focus on clear reproduction steps, verifiable observations, practical risk ass
 
 | Area | Example |
 |---|---|
+| DashLink low-light scanning | [DoorDash Dasher package-scanner torch does not enable the light](bug-reports/doordash-ios/dashlink/DOORDASH-DASHLINK-IOS-001-scanner-torch-control-does-not-enable-light.md) |
+| Context-sensitive photo validation | [DashLink photo checks dispute flash-lit and Other-location images](bug-reports/doordash-ios/dashlink/DOORDASH-DASHLINK-IOS-002-photo-check-disputes-flash-and-other-location-images.md) |
 | Delivery scanner recovery testing | [Amazon Flex QR scanner gives no result at delivery stops until restart](bug-reports/amazon-flex/AMAZON-FLEX-011-delivery-qr-scanner-unresponsive-until-app-restart.md) |
 | Scanner overlay and identification testing | [Amazon Flex station scanner displays 1 for every package until restart](bug-reports/amazon-flex/AMAZON-FLEX-012-station-scanner-shows-one-for-every-package.md) |
 | Comparative vehicle-fit assessment | [Roadie shows disputed Tight Fit and Easy Fit ratings for the same Gig across two Prius generations](bug-reports/roadie-ios/ROADIE-IOS-001-same-gig-has-disputed-fit-ratings-for-two-prius-generations.md) |
