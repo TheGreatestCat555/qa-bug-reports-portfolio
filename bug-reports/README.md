@@ -4,6 +4,7 @@ Reports in this section are based on observed behavior. Drafts remain clearly ma
 
 | ID | Product area | Platform | Category | Severity | Status | Report |
 |---|---|---|---|---|---|---|
+| INSTAGRAM-IOS-001 | Instagram / Telegram call interaction | iOS (iPhone 14 Pro Max) | Video Playback / Audio State / Call Interruption / Recovery | Medium candidate | Draft | [Video audio stays silent after declining an incoming Telegram video call](instagram-ios/INSTAGRAM-IOS-001-video-audio-stays-silent-after-declining-telegram-video-call.md) |
 | DOORDASH-DASHLINK-IOS-001 | DoorDash Dasher / DashLink | iOS (iPhone 14 Pro Max) | Package Scanning / Torch Control / Low-Light Recovery | High candidate | Draft | [Package-scanner torch control does not enable the light](doordash-ios/dashlink/DOORDASH-DASHLINK-IOS-001-scanner-torch-control-does-not-enable-light.md) |
 | DOORDASH-DASHLINK-IOS-002 | DoorDash Dasher / DashLink | iOS (iPhone 14 Pro Max) | Photo Validation Candidate / Flash / Other Location / Recovery | Medium candidate | Draft | [Photo checks dispute flash-lit images and prevent acceptance for Other drop-off locations](doordash-ios/dashlink/DOORDASH-DASHLINK-IOS-002-photo-check-disputes-flash-and-other-location-images.md) |
 | AMAZON-FLEX-011 | Amazon Flex | iOS (iPhone 14 Pro Max) | QR Scanning / Delivery Workflow / Error Communication / Recovery | High candidate | Draft | [Delivery QR scanner gives no result until the app is restarted](amazon-flex/AMAZON-FLEX-011-delivery-qr-scanner-unresponsive-until-app-restart.md) |
