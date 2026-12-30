@@ -18,8 +18,8 @@ Selecting `confidence` from the suggestions shown for a partially entered word r
 |---|---|
 | Device | iPhone 14 Pro Max, based on the reporter's existing device context; not independently identifiable from these screenshots |
 | Installed iOS version/build | Not recorded for this incident |
-| Installed Google Translate version/build | Not recorded; the reporter says the App Store displays Update |
-| Latest US App Store reference | 10.50.421, dated December 7 and listed when checked December 30, 2026; not the confirmed affected version |
+| Installed Google Translate version | 10.50.421, confirmed by the follow-up iPhone Storage screenshot supplied for this report on December 30, 2026; separate build identifier not shown |
+| Latest US App Store reference | 10.50.421, dated December 7 and listed when checked December 30, 2026; matches the version shown in the follow-up device screenshot |
 | Language pair | English to Russian, shown in the screenshots |
 | Appearance / orientation | Dark appearance / portrait, shown in the screenshots |
 | Input and accessibility settings | Text input; keyboard language, text size, Display Zoom, and accessibility settings not recorded |
@@ -69,7 +69,7 @@ The reporter estimates three to four attempts, all showing the problem for `conf
 
 ## Priority
 
-**To be assessed.** The repeated word-specific result warrants investigation; affected builds, user reach, and behavior after the available update are unknown.
+**To be assessed.** The repeated word-specific result warrants investigation; the range of affected builds, user reach, and behavior after an update are unknown.
 
 ## Category
 
@@ -81,13 +81,14 @@ No workaround for the affected word has been verified. Looking up another word i
 
 ## Evidence
 
-Three supplied screenshots are attached without editing. Their numbering follows the supplied attachment order, not an established interaction timeline.
+Three result screenshots and a follow-up installed-version screenshot are attached without editing. The result images follow the supplied attachment order, not an established interaction timeline.
 
 | Screenshot | Visible evidence |
 |---|---|
 | [1](evidence/GOOGLE-TRANSLATE-IOS-001/01-keyboard-and-displaced-content.jpg) | Displaced translation at the top; keyboard, text-selection menu, and playback controls visible |
 | [2](evidence/GOOGLE-TRANSLATE-IOS-001/02-overlapping-source-and-translation.jpg) | Source/translation overlap and displaced labels and controls |
 | [3](evidence/GOOGLE-TRANSLATE-IOS-001/03-displaced-pronunciation-and-controls.jpg) | Changed layout with remaining status-area intrusion and displaced controls |
+| [4](evidence/GOOGLE-TRANSLATE-IOS-001/04-installed-version-10-50-421.jpg) | iPhone Storage identifies Google Translate version 10.50.421; supplied as follow-up environment evidence |
 
 - [Evidence provenance and SHA-256 hashes](evidence/GOOGLE-TRANSLATE-IOS-001/README.md).
 - No recording of the initial prefix, suggestion tap, or successful comparison word was supplied.
@@ -95,10 +96,10 @@ Three supplied screenshots are attached without editing. Their numbering follows
 
 ## Notes and follow-up
 
-- Record the installed application and OS versions before updating. A store version is not device telemetry.
+- The follow-up device screenshot confirms installed Google Translate 10.50.421. The initial account mentioned an Update button, but no update action or intervening version change was documented. The screenshot establishes the version at follow-up, not a controlled retest on that version. The installed iOS version remains to be recorded.
 - Capture the exact prefix and the successful comparison word, then repeat the affected and comparison paths with a counted number of attempts.
 - Compare suggestion selection with full-word submission, and keyboard-visible with keyboard-hidden states. Check whether text selection or playback controls were opened before or after the overlap; the screenshots alone do not establish that sequence.
-- Retest after recording the current state and installing the available update. No claim is made that the latest release contains or fixes this defect.
+- Retest on the confirmed installed version; if an update is available, record its version and compare after installation. No claim is made that an update fixes this defect.
 - Record text size, Display Zoom, orientation, and whether reopening the result restores its layout. A rendering or layout-state issue is plausible, but its cause is not established.
 
 ## Reference
